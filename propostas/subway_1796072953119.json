@@ -366,7 +366,5 @@
       "responsavel": "joao.carlos@ifood.com.br"
     }
   ],
-  "_migrateV": 3,
-  "_gh_path": "propostas/subway_1796072953119.json",
-  "_gh_sha": "d0af79c40415b00b0b813648f33337134d03a192"
+  "_migrateV": 7
 }
