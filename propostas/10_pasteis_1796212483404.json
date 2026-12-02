@@ -1,0 +1,253 @@
+{
+  "id": 1796212483404,
+  "data": "02/12/2026",
+  "hora": "08:54",
+  "dataCriacao": "2026-12-02T11:54:43.404Z",
+  "dataModificacao": "2026-12-02T11:54:43.404Z",
+  "nome": "10 Pastéis",
+  "lj": 47,
+  "ct": 60,
+  "ro": 6,
+  "responsavel": "joao.carlos@ifood.com.br",
+  "segmento": "",
+  "culinaria": "",
+  "estado": "PR",
+  "conc": "",
+  "concIncluir": false,
+  "dores": [],
+  "setup": 3600,
+  "inst": 950,
+  "ixSetup": false,
+  "ixInst": false,
+  "ixInstExist": false,
+  "instFranquia": 950,
+  "rebInst": 0,
+  "inv": 3000,
+  "invModo": "none",
+  "ms": 390,
+  "opcTotal": 129.9,
+  "addTotal": 270,
+  "rb": 10,
+  "incAnual": 0,
+  "incMes": 0,
+  "devVal": 0,
+  "devHoras": 0,
+  "devObs": "",
+  "obsGeral": "",
+  "invMeses": 0,
+  "invMensal": 0,
+  "ecoIncentivo": true,
+  "ecoProd": true,
+  "ecoFixe": true,
+  "fixeOn": [
+    {
+      "id": "crm_admin",
+      "nm": "CRM Admin",
+      "v": 179,
+      "desc": "Painel administrativo do CRM para gestão da base de clientes, campanhas e comunicação"
+    }
+  ],
+  "dMax": 20,
+  "skipPlano": true,
+  "modeloDesc": "linear",
+  "prazo": 6,
+  "mesesDesconto": 12,
+  "modulos": [
+    "PDV — 1",
+    "KDS — Até 3",
+    "Totem — 1",
+    "TEF — Primeira integração",
+    "3S Eats — Combo Super App"
+  ],
+  "meIds": [
+    "pdv_1",
+    "kds_3",
+    "totem_1"
+  ],
+  "meData": [
+    {
+      "id": "pdv_1",
+      "v": 300,
+      "ix": false
+    },
+    {
+      "id": "kds_3",
+      "v": 40,
+      "ix": false
+    },
+    {
+      "id": "totem_1",
+      "v": 50,
+      "ix": false
+    }
+  ],
+  "maOn": [
+    {
+      "id": "pdv_adic",
+      "on": true,
+      "ix": false,
+      "v": 49.9,
+      "incMens": false
+    },
+    {
+      "id": "kds_adic",
+      "on": false,
+      "ix": false,
+      "v": 60,
+      "incMens": true
+    },
+    {
+      "id": "totem_adic",
+      "on": true,
+      "ix": false,
+      "v": 80,
+      "incMens": false
+    },
+    {
+      "id": "pos_1",
+      "on": false,
+      "ix": false,
+      "v": 80,
+      "incMens": true
+    },
+    {
+      "id": "pos_3",
+      "on": false,
+      "ix": false,
+      "v": 100,
+      "incMens": true
+    },
+    {
+      "id": "pos_5",
+      "on": false,
+      "ix": false,
+      "v": 150,
+      "incMens": true
+    },
+    {
+      "id": "pos_ilim",
+      "on": false,
+      "ix": false,
+      "v": 350,
+      "incMens": true
+    },
+    {
+      "id": "marca",
+      "on": false,
+      "ix": false,
+      "v": 100,
+      "incMens": true
+    },
+    {
+      "id": "nav_extra",
+      "on": false,
+      "ix": false,
+      "v": 250,
+      "incMens": true
+    },
+    {
+      "id": "totem_soft",
+      "on": false,
+      "ix": false,
+      "v": 80,
+      "incMens": false
+    },
+    {
+      "id": "multimarca",
+      "on": false,
+      "ix": false,
+      "v": 50,
+      "incMens": false
+    }
+  ],
+  "mxOn": [
+    {
+      "id": "tef_1",
+      "on": true,
+      "v": 90,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "tef_adic",
+      "on": false,
+      "v": 25.22,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "tef_5",
+      "on": false,
+      "v": 21.93,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "3sgo",
+      "on": false,
+      "v": 60,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "bi_simples",
+      "on": false,
+      "v": 120,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "bi_admin",
+      "on": false,
+      "v": 220,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "bi_setup",
+      "on": false,
+      "v": 1200,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "kinesis",
+      "on": false,
+      "v": 300,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "eats_d",
+      "on": false,
+      "v": 180,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "eats_m",
+      "on": false,
+      "v": 180,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "eats_combo",
+      "on": true,
+      "v": 180,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "eats_setup",
+      "on": false,
+      "v": 2000,
+      "ix": false,
+      "incMens": false
+    }
+  ],
+  "historico": [],
+  "_migrateV": 3,
+  "_gh_path": "propostas/10_pasteis_1796212483404.json",
+  "_gh_sha": null
+}
