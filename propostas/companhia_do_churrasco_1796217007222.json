@@ -1,9 +1,9 @@
 {
   "id": 1796217007222,
   "data": "02/12/2026",
-  "hora": "10:10",
+  "hora": "10:21",
   "dataCriacao": "2026-12-02T13:10:07.222Z",
-  "dataModificacao": "2026-12-02T13:10:07.222Z",
+  "dataModificacao": "2026-12-02T13:21:03.953Z",
   "nome": "Companhia do Churrasco",
   "lj": 40,
   "ct": 36,
@@ -18,7 +18,7 @@
   "setup": 3000,
   "inst": 1622,
   "ixSetup": false,
-  "ixInst": false,
+  "ixInst": true,
   "ixInstExist": false,
   "instFranquia": 1622,
   "rebInst": 0,
@@ -232,8 +232,38 @@
       "incMens": false
     }
   ],
-  "historico": [],
+  "historico": [
+    {
+      "data": "2026-12-02T13:10:07.222Z",
+      "nome": "Companhia do Churrasco",
+      "lj": 40,
+      "ct": 36,
+      "ro": 3,
+      "ms": 500,
+      "addTotal": 0,
+      "setup": 3000,
+      "inst": 1622,
+      "invModo": "none",
+      "ixSetup": false,
+      "ixInst": false,
+      "ixInstExist": false,
+      "rb": 0,
+      "incAnual": 0,
+      "incMes": 0,
+      "devVal": 0,
+      "devHoras": 0,
+      "devObs": "",
+      "obsGeral": "",
+      "invMeses": 0,
+      "invMensal": 0,
+      "dMax": 20,
+      "modeloDesc": "linear",
+      "prazo": 3,
+      "mesesDesconto": 12,
+      "responsavel": "joao.carlos@ifood.com.br"
+    }
+  ],
   "_migrateV": 3,
   "_gh_path": "propostas/companhia_do_churrasco_1796217007222.json",
-  "_gh_sha": null
+  "_gh_sha": "ad1da6408abb0e1e96c90b7355fb7da40ddfafdd"
 }
