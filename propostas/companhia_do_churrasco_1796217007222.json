@@ -292,7 +292,5 @@
       "responsavel": "joao.carlos@ifood.com.br"
     }
   ],
-  "_migrateV": 3,
-  "_gh_path": "propostas/companhia_do_churrasco_1796217007222.json",
-  "_gh_sha": "3af81351a4a2d2419c62e9cd754be91f9f91aeab"
+  "_migrateV": 7
 }
