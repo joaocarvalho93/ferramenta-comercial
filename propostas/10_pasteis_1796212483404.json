@@ -277,7 +277,5 @@
       "responsavel": "joao.carlos@ifood.com.br"
     }
   ],
-  "_migrateV": 3,
-  "_gh_path": "propostas/10_pasteis_1796212483404.json",
-  "_gh_sha": "5df599a9441f10e788430aaac702bf48b619ac3b"
+  "_migrateV": 7
 }
