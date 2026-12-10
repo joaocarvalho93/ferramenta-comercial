@@ -1,0 +1,260 @@
+{
+  "id": 1796928582836,
+  "data": "10/12/2026",
+  "hora": "15:49",
+  "dataCriacao": "2026-12-10T18:49:42.835Z",
+  "dataModificacao": "2026-12-10T18:49:42.835Z",
+  "nome": "Páprica BUrguer",
+  "lj": 5,
+  "ct": 48,
+  "ro": 2,
+  "responsavel": "joao.carlos@ifood.com.br",
+  "segmento": "",
+  "culinaria": "",
+  "estado": "",
+  "conc": "",
+  "concIncluir": false,
+  "dores": [],
+  "setup": 3000,
+  "inst": 1000,
+  "ixSetup": true,
+  "ixInst": false,
+  "ixInstExist": false,
+  "instFranquia": 1000,
+  "rebInst": 0,
+  "inv": 3000,
+  "invModo": "none",
+  "ms": 630,
+  "opcTotal": 0,
+  "addTotal": 0,
+  "rb": 0,
+  "incAnual": 0,
+  "incMes": 0,
+  "devVal": 0,
+  "devHoras": 0,
+  "devObs": "",
+  "obsGeral": "",
+  "invMeses": 0,
+  "invMensal": 0,
+  "ecoIncentivo": false,
+  "ecoProd": false,
+  "ecoFixe": false,
+  "fixeOn": [],
+  "dMax": 20,
+  "skipPlano": true,
+  "modeloDesc": "linear",
+  "prazo": 2,
+  "mesesDesconto": 12,
+  "modulos": [
+    "PDV — Até 3",
+    "KDS — Até 3",
+    "Produção Impressoras — Ilimitado",
+    "Totem — Ilimitado",
+    "Marketplace — iFood / Rappi / 99 / Keeta / Open Delivery",
+    "POS Mobile — Ilimitado",
+    "Marca Adicional"
+  ],
+  "meIds": [
+    "pdv_3",
+    "kds_3",
+    "imp_ilim",
+    "totem_ilim",
+    "mkt_full"
+  ],
+  "meData": [
+    {
+      "id": "pdv_3",
+      "v": 250,
+      "ix": false
+    },
+    {
+      "id": "kds_3",
+      "v": 100,
+      "ix": false
+    },
+    {
+      "id": "imp_ilim",
+      "v": 100,
+      "ix": false
+    },
+    {
+      "id": "totem_ilim",
+      "v": 180,
+      "ix": false
+    },
+    {
+      "id": "mkt_full",
+      "v": 150,
+      "ix": true
+    }
+  ],
+  "maOn": [
+    {
+      "id": "pdv_adic",
+      "on": false,
+      "ix": false,
+      "v": 49.9,
+      "incMens": true
+    },
+    {
+      "id": "kds_adic",
+      "on": false,
+      "ix": false,
+      "v": 60,
+      "incMens": true
+    },
+    {
+      "id": "totem_adic",
+      "on": false,
+      "ix": false,
+      "v": 65,
+      "incMens": true
+    },
+    {
+      "id": "pos_1",
+      "on": false,
+      "ix": false,
+      "v": 80,
+      "incMens": true
+    },
+    {
+      "id": "pos_3",
+      "on": false,
+      "ix": false,
+      "v": 100,
+      "incMens": true
+    },
+    {
+      "id": "pos_5",
+      "on": false,
+      "ix": false,
+      "v": 150,
+      "incMens": true
+    },
+    {
+      "id": "pos_ilim",
+      "on": true,
+      "ix": true,
+      "v": 350,
+      "incMens": true
+    },
+    {
+      "id": "marca",
+      "on": true,
+      "ix": true,
+      "v": 100,
+      "incMens": true
+    },
+    {
+      "id": "nav_extra",
+      "on": false,
+      "ix": false,
+      "v": 250,
+      "incMens": true
+    },
+    {
+      "id": "totem_soft",
+      "on": false,
+      "ix": false,
+      "v": 80,
+      "incMens": false
+    },
+    {
+      "id": "multimarca",
+      "on": false,
+      "ix": false,
+      "v": 50,
+      "incMens": false
+    }
+  ],
+  "mxOn": [
+    {
+      "id": "tef_1",
+      "on": false,
+      "v": 99,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "tef_adic",
+      "on": false,
+      "v": 25.22,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "tef_5",
+      "on": false,
+      "v": 21.93,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "3sgo",
+      "on": false,
+      "v": 60,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "bi_simples",
+      "on": false,
+      "v": 120,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "bi_admin",
+      "on": false,
+      "v": 220,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "bi_setup",
+      "on": false,
+      "v": 1200,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "kinesis",
+      "on": false,
+      "v": 300,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "eats_d",
+      "on": false,
+      "v": 180,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "eats_m",
+      "on": false,
+      "v": 180,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "eats_combo",
+      "on": false,
+      "v": 300,
+      "ix": false,
+      "incMens": false
+    },
+    {
+      "id": "eats_setup",
+      "on": false,
+      "v": 2000,
+      "ix": false,
+      "incMens": false
+    }
+  ],
+  "historico": [],
+  "_migrateV": 3,
+  "_gh_path": "propostas/paprica_burguer_1796928582836.json",
+  "_gh_sha": null
+}
